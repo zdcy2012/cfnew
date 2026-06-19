@@ -1,0 +1,18 @@
+# 排除不需要忽略的文件 (允许上传的文件)
+!_worker.js
+!index.html
+!README.md
+!.gitignore
+
+# 忽略 Node.js 相关
+node_modules/
+package-lock.json
+package.json
+
+# 忽略临时文件和备份
+*.bak
+*.zip
+.gemini/
+obfuscate_worker.js
+obfuscate.yml
+raw_cfnew.js

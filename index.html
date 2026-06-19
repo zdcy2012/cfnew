@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZDCY's Tech Insights | 探索云端技术</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --text-color: #1e293b;
+            --card-bg: #ffffff;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: -2rem auto 2rem;
+            padding: 0 1rem;
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            margin-bottom: 2rem;
+        }
+        h1 { margin: 0; font-size: 2.5rem; }
+        .subtitle { opacity: 0.8; font-size: 1.1rem; margin-top: 0.5rem; }
+        .post-list { list-style: none; padding: 0; }
+        .post-item {
+            border-bottom: 1px solid #e2e8f0;
+            padding: 1.5rem 0;
+        }
+        .post-item:last-child { border: none; }
+        .post-title {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 1.25rem;
+            font-weight: bold;
+            display: block;
+        }
+        .post-meta {
+            font-size: 0.875rem;
+            color: #64748b;
+            margin-top: 0.25rem;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ZDCY's Tech Insights</h1>
+        <p class="subtitle">记录关于边缘计算、Serverless 与网络技术的思考</p>
+    </header>
+    <div class="container">
+        <div class="card">
+            <h2>近期文章</h2>
+            <div class="post-list">
+                <article class="post-item">
+                    <a href="#" class="post-title">探索 Cloudflare Pages 的高级部署模式</a>
+                    <div class="post-meta">发布于 2026年6月15日 · 5 分钟阅读</div>
+                </article>
+                <article class="post-item">
+                    <a href="#" class="post-title">为什么 Serverless 是未来的架构趋势？</a>
+                    <div class="post-meta">发布于 2026年6月10日 · 8 分钟阅读</div>
+                </article>
+                <article class="post-item">
+                    <a href="#" class="post-title">深入理解 TLS 1.3 握手协议</a>
+                    <div class="post-meta">发布于 2026年6月05日 · 12 分钟阅读</div>
+                </article>
+            </div>
+        </div>
+        <div class="card">
+            <h2>关于我</h2>
+            <p>你好！我是紫电穿云，一名对边缘计算和高性能网络充满热情的开发者。这个博客是我分享技术心得和实验成果的地方。</p>
+        </div>
+    </div>
+    <footer>
+        &copy; 2026 ZDCY's Tech Blog. Powered by Cloudflare Pages.
+    </footer>
+</body>
+</html>
